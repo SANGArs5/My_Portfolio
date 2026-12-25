@@ -1,8 +1,8 @@
 import React from 'react';
-import { externalLinkIcon, githubIcon, figmaIcon } from '../data/icons';
+import { githubIcon, figmaIcon } from '../data/icons';
 import { projectsList } from '../data/portfolioData';
 
-export default function Projects({ onOpenModal }) {
+export default function Projects() {
   return (
     <section id="projects" className="section-wrapper projects-section">
       <div className="container">
@@ -245,15 +245,6 @@ export default function Projects({ onOpenModal }) {
                       <span className="github-arrow">↗</span>
                     </a>
                   )}
-
-                  <button
-                    type="button"
-                    className="project-link"
-                    onClick={() => onOpenModal && onOpenModal(project)}
-                  >
-                    <span>Discuss this project</span>
-                    <img src={externalLinkIcon} alt="" width="17" height="17" />
-                  </button>
                 </div>
               </div>
             </article>

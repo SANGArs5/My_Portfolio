@@ -35,6 +35,9 @@ import quizbehaviorSidebar from '../assets/quizbehavior-sidebar.png';
 import quizbehaviorDashboard from '../assets/quizbehavior-dashboard.png';
 import pointsalePreview from '../assets/pointsale-preview.png';
 import cflDashboard from '../assets/cfl-dashboard.png';
+import stayloSplash from '../assets/staylo-splash.png';
+import stayloLandlord from '../assets/staylo-landlord.png';
+import stayloRenter from '../assets/staylo-renter.png';
 
 export {
   arrowRightIcon,
@@ -73,4 +76,7 @@ export {
   quizbehaviorDashboard,
   pointsalePreview,
   cflDashboard,
+  stayloSplash,
+  stayloLandlord,
+  stayloRenter,
 };

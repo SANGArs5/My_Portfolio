@@ -26,6 +26,9 @@ import {
   quizbehaviorDashboard,
   pointsalePreview,
   cflDashboard,
+  stayloSplash,
+  stayloLandlord,
+  stayloRenter,
 } from './icons';
 
 export const personalInfo = {
@@ -160,6 +163,31 @@ export const projectsList = [
       { label: 'Season Matches', value: '132 Fixtures' },
       { label: 'Feature Modules', value: '9 Modules' },
       { label: 'Live Data', value: 'AllSports API' },
+    ],
+  },
+  {
+    id: '04',
+    category: 'FULL-STACK MOBILE APPLICATION',
+    title: 'StayLo',
+    subtitle: 'Landlord & Renter Portal',
+    description:
+      'A full-stack room rental management app connecting landlords and renters in one place. Features room & lease tracking, itemized monthly invoicing with KHQR & payment slip verification, maintenance ticket workflows, and role-based JWT security.',
+    tags: ['Flutter', 'NestJS', 'PostgreSQL', 'Prisma', 'Docker'],
+    colorTheme: 'sky',
+    accentColor: 'sky',
+    previewVariant: 'tilted-pos',
+    githubUrl: 'https://github.com/SANGArs5/StayLo',
+    image: stayloLandlord,
+    splashImage: stayloSplash,
+    landlordImage: stayloLandlord,
+    renterImage: stayloRenter,
+    deviceType: 'mobile',
+    urlDisplay: 'staylo.app/rental-portal',
+    metrics: [
+      { label: 'Monthly Target', value: '$8,420' },
+      { label: 'Occupancy', value: '10 / 12 Rooms' },
+      { label: 'Collection Rate', value: '83% Paid' },
+      { label: 'Payment Flow', value: 'KHQR & Slips' },
     ],
   },
 ];

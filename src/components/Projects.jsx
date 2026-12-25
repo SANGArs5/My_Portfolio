@@ -123,6 +123,59 @@ export default function Projects({ onOpenModal }) {
                         />
                       </div>
                     </div>
+                  ) : project.id === '04' && project.splashImage && project.landlordImage && project.renterImage ? (
+                    /* Clean & Creative StayLo Triple Mobile Showcase Mockup */
+                    <div className="browser-mockup staylo-showcase-mockup">
+                      <div className="mockup-header staylo-mockup-header">
+                        <div className="mockup-header-left">
+                          <span className="mockup-dot accent-sky"></span>
+                          <span className="mockup-dot subtle"></span>
+                          <span className="mockup-dot subtle"></span>
+                        </div>
+                        <div className="mockup-url-pill staylo-url-pill">
+                          <span className="mobile-phone-icon">📱</span> staylo.app/rental-portal
+                        </div>
+                        <div className="mockup-live-indicator staylo-live-indicator">
+                          <span className="live-dot-pulse sky-pulse"></span>
+                          <span>Live</span>
+                        </div>
+                      </div>
+
+                      <div className="mockup-dashboard-viewport staylo-viewport">
+                        <div className="staylo-phones-grid">
+                          <div className="staylo-phone-frame staylo-phone-side">
+                            <img
+                              src={project.splashImage}
+                              alt="StayLo Splash Screen"
+                              className="staylo-screen-img"
+                            />
+                          </div>
+                          <div className="staylo-phone-frame staylo-phone-center">
+                            <img
+                              src={project.landlordImage}
+                              alt="StayLo Landlord Overview Screen"
+                              className="staylo-screen-img"
+                            />
+                          </div>
+                          <div className="staylo-phone-frame staylo-phone-side">
+                            <img
+                              src={project.renterImage}
+                              alt="StayLo Renter Home Screen"
+                              className="staylo-screen-img"
+                            />
+                          </div>
+                        </div>
+
+                        <div className="floating-metric-badge badge-top-right">
+                          <span className="badge-tag badge-tag-sky">STAYLO</span>
+                          <span className="badge-text">Role-Based Rental Portal</span>
+                        </div>
+                        <div className="floating-metric-badge badge-bottom-left">
+                          <span className="badge-pulse-indicator sky-glow"></span>
+                          <span className="badge-text">KHQR & Receipt Verification</span>
+                        </div>
+                      </div>
+                    </div>
                   ) : (
                     /* Default Abstract Mockup */
                     <div className="browser-mockup">
